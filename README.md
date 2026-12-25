@@ -44,25 +44,41 @@ The Smart Network Design System helps users build, visualize, and optimize netwo
 
 1. Clone the repository:
 
-   `git clone YOUR_REPOSITORY_URL`
+   ```bash
+   git clone https://github.com/santosh-bhairagoni/smart-network-design-system.git
+   ```
 
-2. Open the project folder:
+2. Navigate to the project folder:
 
-   `cd IP-1`
+   ```bash
+   cd smart-network-design-system
+   ```
 
 3. Install dependencies:
 
-   `npm install`
+   ```bash
+   npm install
+   ```
 
 4. Start the development server:
 
-   `npm run dev`
-
-5. Open the local URL displayed in your terminal.
+   ```bash
+   npm run dev
+   ```
 
 ## Project Screenshots
 
-Screenshots of the application will be added here.
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Network Builder
+![Network Builder](screenshots/network-builder.png)
+
+### MST Algorithms
+![MST Algorithms](screenshots/mst-algorithms.png)
+
+### Shortest Path
+![Shortest Path](screenshots/shortest-path.png)
 
 ## Applications
 
