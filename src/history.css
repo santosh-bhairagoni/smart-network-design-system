@@ -1,0 +1,89 @@
+.history-panel {
+  padding: 18px 20px;
+  margin: 0 0 24px;
+}
+
+.history-count {
+  color: var(--muted);
+  font: 600 12px 'Space Grotesk';
+}
+
+.history-list {
+  display: grid;
+  gap: 8px;
+}
+
+.history-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.history-details {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.history-details strong {
+  overflow: hidden;
+  color: var(--navy);
+  font: 600 13px 'Space Grotesk';
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.history-details span,
+.history-details small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.history-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+}
+
+.history-actions .button {
+  padding: 8px 12px;
+  font-size: 11px;
+}
+
+.history-delete {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  padding: 0;
+  place-items: center;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+}
+
+.history-delete:hover {
+  background: #feecec;
+  color: #c24141;
+}
+
+.history-empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 560px) {
+  .history-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .history-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
